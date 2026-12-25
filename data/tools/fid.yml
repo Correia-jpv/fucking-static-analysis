@@ -1,0 +1,11 @@
+name: fid
+categories:
+  - linter
+tags:
+  - fides
+license: MIT License
+types:
+  - cli
+source: "https://github.com/pledgeandgrow/fid"
+homepage: "https://github.com/pledgeandgrow/fid"
+description: Self-hosted compiler and toolchain for the Fides language, with static analysis built in: `fid check` (type, borrow, effect and capability checks), `fid lint` (unused code, unwrap(), quadratic loops), `fid audit` (unsafe code reachable from a program), `fid explain` (checks removed/kept, allocation sites) and `fid fmt`.

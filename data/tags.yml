@@ -125,6 +125,9 @@
 - name: F#
   value: fsharp
   type: language
+- name: Fides
+  value: fides
+  type: language
 - name: Fortran
   value: fortran
   type: language
